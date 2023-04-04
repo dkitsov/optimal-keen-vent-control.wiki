@@ -1,0 +1,22 @@
+== Node Help: ==
+=== Purpose: ===
+Times the interval at which the vents are controlled unless restarted by Offsets and Targets input. The timer will stop the flow once it receives the stop message when the HVAC is not running. 
+=== Dependencies: ===
+The node needs to receive the 'stop' message to stop the flow.
+=== Need: ===
+This node is necessary for this flow to operate correctly. Without this node, the vents will continue adjusting indefinitely on a set interval.
+
+----
+
+== Operational considerations ==
+The node's 'resend it every' value is 120 seconds.
+
+Shorter loops are more reactive to temperature changes but will result in increased vent activity, causing:
+* increased vent operation noise
+* shorter battery lifespan for the vents with battery power
+
+Longer loops will have the opposite effect—potentially lowering the effectiveness but with the benefit of longer battery life and less operational noise.
+
+One imagines that in the setups with undersized HVAC, longer cycle times may be better—as it could take longer to change the current temperature once the system starts running.
+
+Perhaps in the future, we will implement the temperature trend calculations with a change in temperature over a threshold triggering the vent adjustment asynchronously.
