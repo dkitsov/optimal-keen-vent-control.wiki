@@ -3,5 +3,5 @@ Welcome to the optimal-keen-vent-control wiki!
 ### Overview
 ### Installation
 ### [Musings](https://github.com/dkitsov/optimal-keen-vent-control/wiki/Musings)
-### Node-RED
+### [Node-RED](https://github.com/dkitsov/optimal-keen-vent-control/wiki/Node-RED)
 ### Home Assistant
