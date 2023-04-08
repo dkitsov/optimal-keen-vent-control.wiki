@@ -56,13 +56,13 @@ The JSON file contains an array of objects under the key "vstw." Each object rep
 
 ## Key-Value Pairs Explanation
 
-1. **vent**: This key contains a string value representing the unique identifier for the group of vents in the room. Each room's vent group is named using the format `group.<room_name>_vents`.
+1. **vent**: This key contains a string value representing the unique identifier for the group of vents in the room. Each room's vent group is named using the format `group.<room_name>_vents`. This corresponds to the name of the vent entities in Home Assistant.
 
 2. **sensor**: This key contains a string value representing the unique identifier for the temperature sensor in the respective room. Each room's sensor is named using the format `sensor.<room_name>_temperature`.
 
 3. **target**: This key contains a string value representing the unique identifier for the target temperature input in the respective room. Each room's target temperature input is named using the format `input_number.<room_name>_keen_target`.
 
-4. **weight**: This key contains a numeric value (a float) representing the weight factor for the room's vent. The weight is not used directly for vent position calculation but rather for calculating the mean of all the vents in the system. Some vents are larger and therefore have a higher weight when the airflow is considered, and how much a particular vent being opened or closed affects the pressure in the system. This is not highly scientific. I simply based the weights on their opening dimensions, as well as the apparent duct ceiling outlets sizes.
+4. **weight**: This key contains a numeric value (a float) representing the weight factor for the room's vent. The weight is not used directly for vent position calculation but rather for calculating the mean of all the vents in the system. Some vents are larger and therefore have a higher weight when the airflow is considered, and how much a particular vent being opened or closed affects the pressure in the system. This is not highly scientific. I based the weights on their opening dimensions and the apparent duct ceiling outlet sizes.
 
-5. **min_position**: This key contains an integer value representing the minimum position (in percentage) that the vent can be set to. This value prevents the vent from being closed completely, ensuring a minimum level of airflow.
+5. **min_position**: This key contains an integer value representing the minimum position (in percentage) to which the vent can be set. This value prevents the vent from being closed completely, ensuring a minimum level of airflow. If this value is not present, the Node-Red function calculating the positions of the vents will use the MIN_POSITION constant.
 
