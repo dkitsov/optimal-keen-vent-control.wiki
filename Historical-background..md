@@ -6,6 +6,10 @@ Unexpectedly, the vents would sometimes open and close on their own without the 
 
 Upon contacting customer service, they advised purchasing new vents, as they do not repair mechanical issues. They suggested that the vents might have been improperly installed, but did not take responsibility for any potential design flaws. I tried devising my own solutions, such as using magnetic tapes to help the louvers adhere to the frame, and increasing friction between the control arm and chassis. Sadly, these attempts proved unsuccessful.
 
-Disappointed and having invested a significant amount of money, I nearly abandoned the system. However, a search for "third-party control for keen vents" led me to Home Assistant and the work of [Daniel M. Zimmerman](https://github.com/dmzimmerman)
+Disappointed and having invested a significant amount of money, I nearly abandoned the system. However, a search for "third-party control for keen vents" led me to Home Assistant and the work of [Daniel M. Zimmerman](https://github.com/dmzimmerman), specifically, his [HomeAssistantKeenVentsEcobeeAutomation](https://github.com/dmzimmerman/HomeAssistantKeenVentsEcobeeAutomation) project.
+
+Over the two years, I was able to adapt, change and build upon it to make the system work well for me, including the small but non-obvious modifications that prevented the backlash.
+Significant progress and departure from the original occurred in early 2023 when I had the time to think about different approaches to setting the vent position, no longer relying on the threshold setting.
+
 
 The rest is history.
