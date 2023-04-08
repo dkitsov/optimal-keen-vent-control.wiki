@@ -2,7 +2,8 @@ Placed in the _/config/vent-settings/_ are three JSON documents: heat_night.json
 While most key-value pairs are the same in all three, there are differences in "min_position" per my sonic and thermal comfort preferences for different situations.
 ## Example
 Each is structured in a similar fashion. As an example, here is the content of the heat_night.json:
-<pre>{
+```JSON
+{
   "vstw": [
     {
     "vent": "group.dining_room_vents", 
@@ -48,7 +49,7 @@ Each is structured in a similar fashion. As an example, here is the content of t
     }
   ]
 }
-</pre>
+```
 
 ## Structure of the file
 
