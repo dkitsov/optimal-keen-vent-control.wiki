@@ -1,0 +1,1 @@
+[Setting.JSON-Structure](https://github.com/dkitsov/optimal-keen-vent-control/wiki/Setting.JSON-Structure)
