@@ -20,12 +20,12 @@ I like to use Studio Code Server (also a HA add-on)
 This folder needs to be placed in the **/config/**
 You may want to remove or rename two or more of the .json files in that folder, depending on how many thermostats and AC units you have. If you choose to rename any of the .json files to suit your setup, you must edit the '…Vent Heat Settings' nodes in the Node-red flow accordingly.
 
-## [Smart Vent Adjustment.json](https://github.com/dkitsov/optimal-keen-vent-control/blob/main/Node-RED%20Flow/Smart%20Vent%20Adjustment.json)
+## [Optimal Keen Vent Control.json](https://github.com/dkitsov/optimal-keen-vent-control/blob/main/Node-RED%20Flow/Optimal%20Keen%20Vent%20Control.json)
 Import a flow using the Import command in Node-RED
 You will have to modify the flow and the content of some of the nodes to make it work for your setup.
 For example, the @dkitsov does not have two thermostats and only has one AC unit, so all of the 'Theatre' nodes were removed from the node tree.
 
-## smart_vent_control.yaml
+## optimal-keen-vent-control.yaml
 Place this into the /config/packages.
 
 Edit the /config/configuration.yaml to include:
