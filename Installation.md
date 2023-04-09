@@ -23,7 +23,7 @@ You may want to remove or rename two or more of the .json files in that folder, 
 ## Optimal Keen Vent Control.json
 Import a flow using the Import command in Node-RED
 You will have to modify the flow and the content of some of the nodes to make it work for your setup.
-For example, the @dkitsov does not have two thermostats and only has one AC unit, so all of the 'Theatre' nodes were removed from the node tree.
+For example, I am not providing the bathroom humidity control here, so the nodes associated with it will not do anything and may be removed.
 
 ## optimal_keen_vent_control.yaml
 Place this into the /config/packages.
