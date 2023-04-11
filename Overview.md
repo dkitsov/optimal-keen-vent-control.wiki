@@ -1,0 +1,2 @@
+Currently, Optimal Keen Vent Control is optimized for setups where all of the duct outlets have a smart vent installed to be controlled by this system.  
+This can work with different configurations without actively accounting for the rooms with no smart vents (even if those rooms have a temperature sensor), by adjusting the MEAN constant. You can lower the value of the constant in the relevant scripts to a value afforded by a presence of the uncontrolled always-open vent.
